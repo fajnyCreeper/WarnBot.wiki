@@ -45,6 +45,37 @@ Bans selected user. User's kick count must be multiple of 5 in order to be kicke
 Banned @Creeperman#1171 for A really good reason
 ```
 ***
+### Check
+#### Parameters:
+* user: Name/mention of user.
+#### Description:
+Sends direct message with warning and kick count.
+#### Usage:
+```
+Admin check for Creeperman007#1171 from Creeper's Sandbox
+Current warnings: 1
+Total warning: 6
+Kicks: 1
+```
+#### Expected response:
+```
+Cleared record for @Creeperman007#1171
+```
+***
+### Clear
+#### Parameters:
+* user: Name/mention of user.
+#### Description:
+Clears user's current warning count.
+#### Usage:
+```
+/clear @Creeperman007#1171
+```
+#### Expected response:
+```
+Cleared record for @Creeperman007#1171
+```
+***
 ### Kick
 #### Parameters:
 * user: Name/mention of user.
