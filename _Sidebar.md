@@ -1,7 +1,14 @@
 # [Home](https://github.com/Creeperman007/WarnBot/wiki)
 # Commands
 * [Everyone](Commands#everyone)
+  * [Info](Commands#info)
+  * [Example](Commands#example)
 * [Admins](Commands#admins)
+  * [Ban](Commands#ban)
+  * [Check](Commands#check)
+  * [Clear](Commands#clear)
+  * [Kick](Commands#kick)
+  * [Warn](Commands#warn)
 * Owner
   * Addusr
   * Rmusr
